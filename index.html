@@ -1,0 +1,169 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      color: #333;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 2.5rem;
+      margin-top: 40px;
+      color: #fff;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+      animation: fadeInDown 2s ease;
+    }
+
+    .bf-photo {
+      margin: 20px auto;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 6px solid #fff;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      animation: zoomIn 1.5s ease;
+    }
+
+    .bf-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    p.subtitle {
+      max-width: 600px;
+      margin: 10px auto 40px;
+      font-size: 1.2rem;
+      color: #fff;
+      opacity: 0.95;
+      animation: fadeInUp 2s ease;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transform: scale(1);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card p {
+      padding: 15px;
+      font-size: 1rem;
+      font-weight: 500;
+      color: #444;
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes zoomIn {
+      from { opacity: 0; transform: scale(0.5); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎉 Happy Birthday to the most caring loving person in my life 🥰</h1>
+
+  <!-- Boyfriend photo section -->
+  <div class="bf-photo">
+    <img src="./img/mylove.jpg" alt="My Love">
+  </div>
+
+  <p class="subtitle">This is a chotu sa gift from my side to remind you the things that make you special to me 💖</p>
+
+  <div class="grid">
+    <!-- Your 10 cards stay the same -->
+    <div class="card">
+      <img src="./img/pic1.jpg" alt="Pic 1">
+      <p>Your love for your family</p>
+    </div>
+    <div class="card">
+      <img src="./img/pic2.jpg" alt="Pic 2">
+      <p>Your love for your friends , your way of nibhaoing your friendship😁</p>
+    </div>
+    <div class="card">
+      <img src="./img/pic3.jpg" alt="Pic 3">
+      <p>Sports loving ⛹   you are really active and energetic when needed 😉😌 </p>
+    </div>
+    <div class="card">
+      <img src="./img/pic4.jpg" alt="Pic 4">
+      <p>Gym - your sculpted body Structure is Hone of the reason for me to keep staring at you 🤤</p>
+    </div>
+    <div class="card">
+      <img src="./img/pic5.jpg" alt="Pic 5">
+      <p>Sleep- you love it so much that you let it control you  </p>
+    </div>
+    <div class="card">
+      <img src="./img/pic6.jpg" alt="Pic 6">
+      <p> Chess - its your "me time" actually 😌</p>
+    </div>
+    <div class="card">
+      <img src="./img/pic7.jpg" alt="Pic 7">
+      <p>Passion for being a good doctor 🤗 
+       you not only want to be just a doctor
+       but a good one with a caring heart and sharp mind 😚
+      may you become a kind doctor with a life full of success,peace and happiness.</p>
+
+    </div>
+    <div class="card">
+      <img src="./img/pic8.jpg" alt="Pic 8">
+      <p>Chicken-  the sukoon on your face after having a masaladar chicken 🍗</p>
+    </div>
+    <div class="card">
+      <img src="./img/pic9.jpg" alt="Pic 9">
+      <p> Music - you feel it deeply ......
+  I love vibing with you when music plays 🥰 </p>
+    </div>
+    <div class="card">
+      <img src="./img/pic10.jpg" alt="Pic 10">
+      <p>Dance - ahhhhh! You just don't  do it....you truly live in it 😌 </p>
+    </div>
+    <!-- ... continue with the rest of your 10 cards -->
+  </div>
+
+</body>
+</html>
